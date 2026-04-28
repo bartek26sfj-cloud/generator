@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+  background-color: #1a1a1a;
+}
+
+h1 {
+  color: #ff4500;
+  font-size: 36px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+#tekst {
+  font-size: 22px;
+  margin: 30px;
+  color: #f0f0f0;
+  font-style: italic;
+}
+
+button {
+  padding: 14px 30px;
+  font-size: 18px;
+  background-color: #ff4500;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #f20202;
+}
